@@ -1,3 +1,5 @@
+using Variant8App.Forms;
+
 namespace Variant8App;
 
 static class Program
@@ -6,6 +8,6 @@ static class Program
     static void Main()
     {
         ApplicationConfiguration.Initialize();
-        Application.Run(new Form());
+        Application.Run(new MainForm());
     }
 }
